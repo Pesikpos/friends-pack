@@ -6,18 +6,12 @@
   "type": "fabric",
   "version": "latest"
  },
- "version": "1.0.1",
+ "version": "1.0.2",
  "files": [
   {
    "path": "mods/fabric-api-0.116.19+1.21.1.jar",
    "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
    "size": 2453994,
-   "policy": "sync"
-  },
-  {
-   "path": "mods/sodium-fabric-0.8.15+mc1.21.1.jar",
-   "sha1": "b3010f80fdc0d2b152bdf8185a614b55a910a455",
-   "size": 1578370,
    "policy": "sync"
   }
  ]
