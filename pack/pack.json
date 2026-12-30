@@ -21,13 +21,7 @@
       "policy": "sync"
     }
   ],
-  "news": [
-    {
-      "date": "2026-12-30",
-      "title": "ку",
-      "text": "ку"
-    }
-  ],
+  "news": [],
   "memory": {
     "min": 2048,
     "recommended": 4096
