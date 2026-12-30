@@ -25,5 +25,7 @@
   "memory": {
     "min": 2048,
     "recommended": 4096
-  }
+  },
+  "background": "assets/bg-1798601443740.jpg",
+  "icon": "assets/icon-1798601449542.jpg"
 }
