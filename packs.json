@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "packs": [
+    {
+      "id": "friends",
+      "url": "pack/pack.json"
+    },
+    {
+      "id": "42",
+      "url": "packs/42/pack.json"
+    }
+  ]
+}

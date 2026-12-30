@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "id": "42",
+  "name": "42",
+  "version": "1.0.0",
+  "minecraft": "1.21.1",
+  "loader": {
+    "type": "fabric",
+    "version": "latest"
+  },
+  "memory": {
+    "min": 2048,
+    "recommended": 4096
+  },
+  "files": [],
+  "news": []
+}
